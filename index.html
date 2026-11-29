@@ -1495,7 +1495,7 @@ if (su) su.addEventListener('click', async () => {
   su.disabled = true;
   try {
     const res = await post({'form-name': 'guest-list', email: em.value});
-    if (!res.ok) throw new Error(res.status);
+    if (!res.ok || res.redirected) throw new Error(res.status);
     note.textContent = 'Thank you, you are on the guest list.'; em.value = '';
   } catch (e) {
     note.textContent = 'Sorry, that did not go through. Please email hello@taylorwoodevents.co.uk.';
@@ -1519,7 +1519,7 @@ form.addEventListener('submit', async ev => {
   send.disabled = true; send.textContent = 'Sending…';
   try {
     const res = await post(new FormData(form));
-    if (!res.ok) throw new Error(res.status);
+    if (!res.ok || res.redirected) throw new Error(res.status);
     form.hidden = true; thanks.hidden = false; form.reset();
     thanks.scrollIntoView({behavior: 'smooth', block: 'center'});
   } catch (e) {
