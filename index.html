@@ -721,7 +721,7 @@ img{max-width:100%}
 <p style="margin: 0; font-size: 12px; letter-spacing: 0.45em; text-transform: uppercase; color: #846638">Your brand, our care</p>
 <h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: clamp(30px, 3.2vw, 44px); line-height: 1.15">Every detail <span style="font-style: italic">on brand</span></h2>
 <div style="width: 48px; height: 1px; background: #A8895A; margin: 4px 0"></div>
-<p style="margin: 0; font-size: 17px; line-height: 1.75; color: #3F3D39">From custom menus and table plans to signage and gifts, we weave your brand through the event without ever making it feel corporate.</p><p style="margin: 0; font-size: 17px; line-height: 1.75; color: #3F3D39">Tell us your date, numbers and budget and we will come back with a proposal within [two working days].</p>
+<p style="margin: 0; font-size: 17px; line-height: 1.75; color: #3F3D39">From custom menus and table plans to signage and gifts, we weave your brand through the event without ever making it feel corporate.</p><p style="margin: 0; font-size: 17px; line-height: 1.75; color: #3F3D39">Tell us your date, numbers and budget and we will come back with a proposal within two working days.</p>
 <a href="#enquire" style="margin-top: 8px; font-size: 16px; text-decoration: none; color: #F6F3EE; background: #1F3A30; padding: 15px 28px">Request a proposal</a>
 </div>
 </div>
@@ -1138,10 +1138,10 @@ img{max-width:100%}
 <div style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 10px">
 <label for="wo-email" style="font-size: 13px; letter-spacing: 0.15em; text-transform: uppercase; color: #5F5C56">Email address</label>
 <div style="display: flex; flex-wrap: wrap; gap: 10px">
-<input id="wo-email" type="email" placeholder="you@example.com" style="flex: 1 1 200px; min-height: 48px; padding: 0 16px; border: 1px solid #CFC7B8; background: #F6F3EE; font-size: 16px; color: #1F1E1C">
+<input id="wo-email" type="email" name="email" autocomplete="email" placeholder="you@example.com" style="flex: 1 1 200px; min-height: 48px; padding: 0 16px; border: 1px solid #CFC7B8; background: #F6F3EE; font-size: 16px; color: #1F1E1C">
 <button type="button" id="wo-signup" style="min-height: 48px; padding: 0 24px; border: 0; background: #1F3A30; color: #F6F3EE; font-family: 'Jost', sans-serif; font-size: 15px; cursor: pointer">Sign up</button>
 </div>
-<p id="wo-note" hidden style="margin: 0; font-size: 14px; color: #5F5C56">Website preview: sign ups are not collected yet.</p>
+<p id="wo-note" hidden role="status" style="margin: 0; font-size: 14px; color: #5F5C56"></p>
 </div>
 </div>
 </div>
@@ -1336,19 +1336,22 @@ img{max-width:100%}
 <p style="margin: 0; font-size: 12px; letter-spacing: 0.45em; text-transform: uppercase; color: #846638">Make an enquiry</p>
 <h1 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: clamp(38px, 4.4vw, 58px); line-height: 1.08">Let’s create something <span style="font-style: italic">beautiful</span></h1>
 <div style="width: 48px; height: 1px; background: #A8895A"></div>
-<p style="margin: 0; font-size: 17px; line-height: 1.75; color: #3F3D39">Tell us a little about your plans and one of us will be in touch within [two working days] to arrange a call or a coffee.</p>
+<p style="margin: 0; font-size: 17px; line-height: 1.75; color: #3F3D39">Tell us a little about your plans and one of us will be in touch within two working days to arrange a call or a coffee.</p>
 <div style="background: #D8D2C7; display: flex; align-items: center; justify-content: center; padding: 24px; box-sizing: border-box; aspect-ratio: 4 / 3; width: 100%; margin-top: 10px">
 <p style="margin: 0; font-size: 12px; line-height: 1.7; letter-spacing: 0.2em; text-transform: uppercase; color: #4F4C46; text-align: center; max-width: 340px">[Stephanie and Katie at a table with coffee and a planning book, natural light]</p>
 </div>
 <div style="display: flex; flex-direction: column; gap: 6px; margin-top: 8px">
-<p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 22px">[hello@ email]</p>
+<p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 22px">hello@taylorwoodevents.co.uk</p>
 <p style="margin: 0; font-size: 16px; color: #3F3D39">[phone]</p>
 <p style="margin: 0; font-size: 15px; color: #5F5C56">Thurgarton, Nottinghamshire</p>
 </div>
 </div>
 
 <div style="flex: 999 1 520px; min-width: 0">
-<div id="enq-form">
+<form id="enq-form" name="enquiry" method="POST" action="/" data-netlify="true" netlify-honeypot="bot-field">
+<input type="hidden" name="form-name" value="enquiry">
+<input type="hidden" name="enquiry-type" id="enq-type" value="Wedding">
+<p hidden><label>Leave this empty <input name="bot-field"></label></p>
 <div style="background: #FFFFFF; padding: 44px 6%; display: flex; flex-direction: column; gap: 28px">
 <div style="display: flex; flex-direction: column; gap: 12px">
 <p style="margin: 0; font-size: 13px; letter-spacing: 0.15em; text-transform: uppercase; color: #5F5C56">I am enquiring about</p>
@@ -1364,33 +1367,33 @@ img{max-width:100%}
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 20px">
 <div style="display: flex; flex-direction: column; gap: 8px">
 <label for="enq-name" style="font-size: 13px; letter-spacing: 0.15em; text-transform: uppercase; color: #5F5C56">Your name</label>
-<input id="enq-name" type="text" placeholder="First and last name" style="min-height: 50px; padding: 0 16px; border: 1px solid #CFC7B8; background: #FFFFFF; font-size: 16px; color: #1F1E1C">
+<input id="enq-name" name="name" required autocomplete="name" type="text" placeholder="First and last name" style="min-height: 50px; padding: 0 16px; border: 1px solid #CFC7B8; background: #FFFFFF; font-size: 16px; color: #1F1E1C">
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px">
 <label for="enq-partner" style="font-size: 13px; letter-spacing: 0.15em; text-transform: uppercase; color: #5F5C56">Partner or company</label>
-<input id="enq-partner" type="text" placeholder="Optional" style="min-height: 50px; padding: 0 16px; border: 1px solid #CFC7B8; background: #FFFFFF; font-size: 16px; color: #1F1E1C">
+<input id="enq-partner" name="partner-or-company" type="text" placeholder="Optional" style="min-height: 50px; padding: 0 16px; border: 1px solid #CFC7B8; background: #FFFFFF; font-size: 16px; color: #1F1E1C">
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px">
 <label for="enq-email" style="font-size: 13px; letter-spacing: 0.15em; text-transform: uppercase; color: #5F5C56">Email</label>
-<input id="enq-email" type="email" placeholder="you@example.com" style="min-height: 50px; padding: 0 16px; border: 1px solid #CFC7B8; background: #FFFFFF; font-size: 16px; color: #1F1E1C">
+<input id="enq-email" name="email" required autocomplete="email" type="email" placeholder="you@example.com" style="min-height: 50px; padding: 0 16px; border: 1px solid #CFC7B8; background: #FFFFFF; font-size: 16px; color: #1F1E1C">
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px">
 <label for="enq-phone" style="font-size: 13px; letter-spacing: 0.15em; text-transform: uppercase; color: #5F5C56">Phone</label>
-<input id="enq-phone" type="tel" placeholder="Optional" style="min-height: 50px; padding: 0 16px; border: 1px solid #CFC7B8; background: #FFFFFF; font-size: 16px; color: #1F1E1C">
+<input id="enq-phone" name="phone" autocomplete="tel" type="tel" placeholder="Optional" style="min-height: 50px; padding: 0 16px; border: 1px solid #CFC7B8; background: #FFFFFF; font-size: 16px; color: #1F1E1C">
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px">
 <label for="enq-date" style="font-size: 13px; letter-spacing: 0.15em; text-transform: uppercase; color: #5F5C56">Date (or rough month)</label>
-<input id="enq-date" type="text" placeholder="e.g. June 2027" style="min-height: 50px; padding: 0 16px; border: 1px solid #CFC7B8; background: #FFFFFF; font-size: 16px; color: #1F1E1C">
+<input id="enq-date" name="date" type="text" placeholder="e.g. June 2027" style="min-height: 50px; padding: 0 16px; border: 1px solid #CFC7B8; background: #FFFFFF; font-size: 16px; color: #1F1E1C">
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px">
 <label for="enq-guests" style="font-size: 13px; letter-spacing: 0.15em; text-transform: uppercase; color: #5F5C56">Number of guests</label>
-<input id="enq-guests" type="text" placeholder="e.g. 80" style="min-height: 50px; padding: 0 16px; border: 1px solid #CFC7B8; background: #FFFFFF; font-size: 16px; color: #1F1E1C">
+<input id="enq-guests" name="guests" type="text" placeholder="e.g. 80" style="min-height: 50px; padding: 0 16px; border: 1px solid #CFC7B8; background: #FFFFFF; font-size: 16px; color: #1F1E1C">
 </div>
 </div>
 <div id="enq-venue-wrap">
 <div style="display: flex; flex-direction: column; gap: 8px">
 <label for="enq-venue" style="font-size: 13px; letter-spacing: 0.15em; text-transform: uppercase; color: #5F5C56">Venue</label>
-<select id="enq-venue" style="min-height: 50px; padding: 0 12px; border: 1px solid #CFC7B8; background: #FFFFFF; font-size: 16px; color: #1F1E1C">
+<select id="enq-venue" name="venue" style="min-height: 50px; padding: 0 12px; border: 1px solid #CFC7B8; background: #FFFFFF; font-size: 16px; color: #1F1E1C">
 <option>We have a venue booked</option>
 <option>We have some ideas</option>
 <option>We would love your help finding one</option>
@@ -1399,14 +1402,14 @@ img{max-width:100%}
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px">
 <label for="enq-msg" style="font-size: 13px; letter-spacing: 0.15em; text-transform: uppercase; color: #5F5C56">Tell us about it</label>
-<textarea id="enq-msg" rows="5" placeholder="The feeling you want, the people you are celebrating, anything you have already decided" style="padding: 14px 16px; border: 1px solid #CFC7B8; background: #FFFFFF; font-size: 16px; line-height: 1.6; color: #1F1E1C; resize: vertical"></textarea>
+<textarea id="enq-msg" name="message" rows="5" placeholder="The feeling you want, the people you are celebrating, anything you have already decided" style="padding: 14px 16px; border: 1px solid #CFC7B8; background: #FFFFFF; font-size: 16px; line-height: 1.6; color: #1F1E1C; resize: vertical"></textarea>
 </div>
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px">
-<button type="button" id="enq-send" style="min-height: 52px; padding: 0 34px; border: 0; background: #1F3A30; color: #F6F3EE; font-family: 'Jost', sans-serif; font-size: 16px; letter-spacing: 0.04em; cursor: pointer">Send enquiry</button>
-<p style="margin: 0; font-size: 14px; color: #5F5C56">We never share your details. <em>Website preview: enquiries are not sent yet.</em></p>
+<button type="submit" id="enq-send" style="min-height: 52px; padding: 0 34px; border: 0; background: #1F3A30; color: #F6F3EE; font-family: 'Jost', sans-serif; font-size: 16px; letter-spacing: 0.04em; cursor: pointer">Send enquiry</button>
+<p style="margin: 0; font-size: 14px; color: #5F5C56">We never share your details.</p>
 </div>
 </div>
-</div>
+</form>
 <div id="enq-thanks" hidden>
 <div style="background: #1F3A30; color: #F6F3EE; padding: 72px 8%; display: flex; flex-direction: column; align-items: center; gap: 20px; text-align: center">
 <svg width="80" height="80" viewBox="0 0 160 160" aria-hidden="true">
@@ -1416,7 +1419,7 @@ img{max-width:100%}
 <text x="92" y="108" text-anchor="middle" font-family="Cormorant Garamond, serif" font-style="italic" font-size="74" font-weight="400" fill="#C9AE80">W</text>
 </svg>
 <h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 44px; line-height: 1.1">Thank you</h2>
-<p style="margin: 0; max-width: 460px; font-size: 17px; line-height: 1.7; color: #E4DED3">We have your <span id="enq-type-label">wedding</span> enquiry and will be in touch within [two working days]. We cannot wait to hear more.</p>
+<p style="margin: 0; max-width: 460px; font-size: 17px; line-height: 1.7; color: #E4DED3">We have your <span id="enq-type-label">wedding</span> enquiry and will be in touch within two working days. We cannot wait to hear more.</p>
 <p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 22px; color: #C9AE80">Stephanie &amp; Katie</p>
 <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 8px">
 <a href="#home" style="font-size: 15px; text-decoration: none; color: #1F3A30; background: #F6F3EE; padding: 14px 26px">Back to home</a>
@@ -1464,6 +1467,7 @@ img{max-width:100%}
 </div>
 
 </section>
+<form name="guest-list" data-netlify="true" netlify-honeypot="bot-field" hidden><input name="email" type="email"><input name="bot-field"></form>
 <script>
 {
 const pages = [...document.querySelectorAll('.pg')];
@@ -1483,8 +1487,21 @@ fbtns.forEach(b => b.addEventListener('click', () => {
   const f = b.dataset.filter;
   document.querySelectorAll('.ev').forEach(e => e.hidden = !(f === 'all' || e.dataset.kind === f));
 }));
+const post = data => fetch('/', {method: 'POST', headers: {'Content-Type': 'application/x-www-form-urlencoded'}, body: new URLSearchParams(data).toString()});
 const su = document.getElementById('wo-signup');
-if (su) su.addEventListener('click', () => { document.getElementById('wo-note').hidden = false; });
+if (su) su.addEventListener('click', async () => {
+  const em = document.getElementById('wo-email'), note = document.getElementById('wo-note');
+  if (!em.value || !em.checkValidity()) { em.reportValidity(); return; }
+  su.disabled = true;
+  try {
+    const res = await post({'form-name': 'guest-list', email: em.value});
+    if (!res.ok) throw new Error(res.status);
+    note.textContent = 'Thank you, you are on the guest list.'; em.value = '';
+  } catch (e) {
+    note.textContent = 'Sorry, that did not go through. Please email hello@taylorwoodevents.co.uk.';
+  }
+  note.hidden = false; su.disabled = false;
+});
 
 const tbtns = [...document.querySelectorAll('[data-type]')];
 const venue = document.getElementById('enq-venue-wrap');
@@ -1493,9 +1510,23 @@ tbtns.forEach(b => b.addEventListener('click', () => {
   tbtns.forEach(x => x.classList.toggle('on', x === b));
   venue.hidden = b.dataset.type !== 'wedding';
   label.textContent = b.textContent.toLowerCase();
+  document.getElementById('enq-type').value = b.textContent;
 }));
 const form = document.getElementById('enq-form'), thanks = document.getElementById('enq-thanks');
-document.getElementById('enq-send').addEventListener('click', () => { form.hidden = true; thanks.hidden = false; });
+const send = document.getElementById('enq-send');
+form.addEventListener('submit', async ev => {
+  ev.preventDefault();
+  send.disabled = true; send.textContent = 'Sending…';
+  try {
+    const res = await post(new FormData(form));
+    if (!res.ok) throw new Error(res.status);
+    form.hidden = true; thanks.hidden = false; form.reset();
+    thanks.scrollIntoView({behavior: 'smooth', block: 'center'});
+  } catch (e) {
+    alert('Sorry, your enquiry did not send. Please email hello@taylorwoodevents.co.uk and we will reply straight away.');
+  }
+  send.disabled = false; send.textContent = 'Send enquiry';
+});
 document.getElementById('enq-reset').addEventListener('click', () => { thanks.hidden = true; form.hidden = false; });
 }
 </script>
