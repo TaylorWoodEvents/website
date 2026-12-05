@@ -9,7 +9,7 @@ Live address (once connected): https://taylorwoodevents.co.uk
 | File or folder | What it is |
 | --- | --- |
 | `index.html` | The whole site: every page lives in this one file and is shown by the menu (Home, Weddings, Celebrations, Corporate, Kitchen Garden, What's on, About, Enquire) |
-| `images/` | Photos used on the site |
+| `images/` | Photos used on the site (photo-01 to photo-44) |
 
 ## How changes are made
 
@@ -21,16 +21,18 @@ Every change is kept in the history, so anything can be undone.
 
 ## Status
 
-The site is still in draft and is hidden from search engines (`noindex` in `index.html`). Remove that line at launch.
+The site is still in draft and is hidden from search engines (`noindex` in `index.html`). Remove that line at launch (planned 27 December 2026).
+
+Updated 5 December 2026 with everything agreed since the first upload: 2027 prices, wedding fees, the concierge section, Restore at the Rectory, Summer Soirée at The Old Rectory, both founders' bios and contact emails, the company number and 44 photos. The enquiry and guest list forms still send to hello@.
 
 Still to fill in before launch:
 
-- Company number (footer)
-- Phone number and Instagram handle (footer)
-- Prices for weddings, celebrations and corporate events
-- Real photos in place of the grey placeholder boxes
-- Testimonials once we have them
-- Enquiry form: connect it so enquiries arrive at hello@taylorwoodevents.co.uk
+- Phone number and Instagram handle (footer and enquiry page)
+- Portraits of both founders and photos for the remaining grey boxes
+- Testimonials, gallery and client logos once we have them
+- Venue partners for intimate weddings, and the village hall and dates still marked "to be confirmed"
+- Kitchen Garden details: the garden paragraph, seasonal produce, ordering and delivery area
+- Prices on the site are proposals until both directors agree them (see the pricing checklist doc)
 
 ## Accounts
 
