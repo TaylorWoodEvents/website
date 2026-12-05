@@ -9,7 +9,7 @@ Live address (once connected): https://taylorwoodevents.co.uk
 | File or folder | What it is |
 | --- | --- |
 | `index.html` | The whole site: every page lives in this one file and is shown by the menu (Home, Weddings, Celebrations, Corporate, Kitchen Garden, What's on, About, Enquire) |
-| `images/` | Photos used on the site (photo-01 to photo-44) |
+| `images/` | Photos used on the site (photo-01 to photo-46, plus the logo files) |
 
 ## How changes are made
 
@@ -21,18 +21,11 @@ Every change is kept in the history, so anything can be undone.
 
 ## Status
 
-The site is still in draft and is hidden from search engines (`noindex` in `index.html`). Remove that line at launch (planned 27 December 2026).
+The site is still in draft and is hidden from search engines (`noindex` in `index.html`). Remove that line at launch (target 27 December 2026).
 
-Updated 5 December 2026 with everything agreed since the first upload: 2027 prices, wedding fees, the concierge section, Restore at the Rectory, Summer Soirée at The Old Rectory, both founders' bios and contact emails, the company number and 44 photos. The enquiry and guest list forms still send to hello@.
+Updated 5 December 2026 (evening): the agreed brand logo is on every page (`images/logo.svg`, with `logo-on-charcoal.svg` for the footer and `logo-mark.svg` for phones) and the monogram is the browser icon (`images/favicon.svg`, `apple-touch-icon.png`). Concierge items show no prices (quote on request). The Spring Tea Dance is on Saturday 8 May 2027, VE Day. 46 photos.
 
-Still to fill in before launch:
-
-- Phone number and Instagram handle (footer and enquiry page)
-- Portraits of both founders and photos for the remaining grey boxes
-- Testimonials, gallery and client logos once we have them
-- Venue partners for intimate weddings, and the village hall and dates still marked "to be confirmed"
-- Kitchen Garden details: the garden paragraph, seasonal produce, ordering and delivery area
-- Prices on the site are proposals until both directors agree them (see the pricing checklist doc)
+The go live checklist lives in the Taylor Wood website launch plan doc.
 
 ## Accounts
 
