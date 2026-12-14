@@ -10,12 +10,13 @@ Live address (once connected): https://taylorwoodevents.co.uk
 | --- | --- |
 | `index.html` | The whole site: every page lives in this one file and is shown by the menu (Home, Weddings, Celebrations, Corporate, Kitchen Garden, What's on, About, Enquire), plus Booking terms and Privacy from the footer |
 | `images/` | Photos used on the site (photo-01 to photo-50, plus the logo files) |
+| `.github/workflows/deploy.yml` | Publishes `index.html` and `images/` to Netlify whenever `main` changes. Needs two repository secrets: `NETLIFY_AUTH_TOKEN` and `NETLIFY_SITE_ID` |
 
 ## How changes are made
 
 1. Make the change to the files (for example `index.html` or a photo in `images/`).
 2. Save it to GitHub on the `main` branch.
-3. Netlify publishes the new version automatically within a minute or two.
+3. GitHub sends the new version to Netlify, which publishes it within a minute or two (see `.github/workflows/deploy.yml`).
 
 Every change is kept in the history, so anything can be undone.
 
