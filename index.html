@@ -68,6 +68,14 @@ img{max-width:100%}
 .gc-card{background:#FFFFFF;display:flex;flex-direction:column;border:1px solid #E6E0D5}
 .gc-section[style*="FFFFFF"] .gc-card{background:#F6F3EE;border-color:transparent}
 .gc-img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;object-position:50% 50%}
+.wo-interest{font:inherit;font-size:15px;color:#F6F3EE;background:#1F3A30;border:0;padding:13px 24px;cursor:pointer}
+.wo-interest:hover{background:#2A4A3E}
+#wo-modal{font-family:'Jost',sans-serif;position:fixed;inset:0;z-index:60;background:rgba(31,30,28,.55);display:flex;align-items:center;justify-content:center;padding:20px}
+#wo-modal[hidden]{display:none}
+#wo-modal .box{background:#F6F3EE;max-width:480px;width:100%;padding:40px 36px;display:flex;flex-direction:column;gap:14px;max-height:92vh;overflow:auto}
+#wo-modal label{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#846638}
+#wo-modal input[type=text],#wo-modal input[type=email],#wo-modal select{font:inherit;font-size:16px;padding:12px;border:1px solid #CFCAC0;background:#fff;width:100%;box-sizing:border-box}
+#wo-modal .row{display:flex;gap:10px;align-items:flex-start;font-size:15px;line-height:1.5;color:#3F3D39}
 .gc-ast{color:#846638;margin-left:2px}
 .gc-footnote{max-width:760px;margin:40px auto 0;text-align:center;font-size:15px;line-height:1.7;color:#5F5C56}
 .gc-mono{aspect-ratio:1/1;background:#1F3A30;display:flex;align-items:center;justify-content:center}
@@ -202,8 +210,8 @@ img{max-width:100%}
 <img src="images/photo-12.jpg" alt="Friends raising glasses under festoon lights at a village garden party, a long linen table with jugs of wild flowers" style="display: block; aspect-ratio: 3 / 2; width: 100%; object-fit: cover; object-position: center 40%">
 <div style="padding: 28px 28px 32px; display: flex; flex-direction: column; gap: 12px; align-items: flex-start">
 <h3 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 30px; line-height: 1.1">Summer Soirée</h3>
-<p style="margin: 0; font-size: 16px; line-height: 1.7; color: #3F3D39">The Old Rectory, Thurgarton</p>
-<p style="margin: 4px 0 0; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 20px; color: #846638">Summer 2027 · £60 per guest</p>
+<p style="margin: 0; font-size: 16px; line-height: 1.7; color: #3F3D39">A long summer evening of drinks, food and music under festoon lights</p>
+<p style="margin: 4px 0 0; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 20px; color: #846638">Summer 2027 · Venue coming soon</p>
 
 </div>
 </div>
@@ -494,7 +502,7 @@ img{max-width:100%}
 <div style="width: 48px; height: 1px; background: #A8895A; margin: 4px 0"></div>
 <p style="margin: 0; font-size: 17px; line-height: 1.75; color: #3F3D39">Spring, 1926. The Reverend is dead, and someone at his dinner table knows exactly why.</p>
 <p style="margin: 0; font-size: 17px; line-height: 1.75; color: #3F3D39">An immersive evening for just twenty guests. You won’t watch the mystery unfold; you’ll live it, with a character to play, secrets to keep and a killer hiding somewhere around the candlelit table.</p>
-<p style="margin: 0; font-size: 17px; line-height: 1.75; color: #3F3D39">Saturday 24 April 2027 · The Old Rectory, Thurgarton · Three courses and a welcome cocktail</p>
+<p style="margin: 0; font-size: 17px; line-height: 1.75; color: #3F3D39">Saturday 24 April 2027 · Venue coming soon · Three courses and a welcome cocktail</p>
 <a href="#whats-on" style="margin-top: 8px; font-size: 16px; text-decoration: none; color: #F6F3EE; background: #1F3A30; padding: 15px 28px">See what’s on</a>
 </div>
 </div>
@@ -1087,7 +1095,7 @@ img{max-width:100%}
 <p style="margin: 0; font-size: 12px; letter-spacing: 0.45em; text-transform: uppercase; color: #846638; padding-left: 0.45em">What’s on · 2027</p>
 <h1 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: clamp(38px, 4.6vw, 60px); line-height: 1.1">Gatherings for <span style="font-style: italic">every season</span></h1>
 <div style="width: 48px; height: 1px; background: #A8895A"></div>
-<p style="margin: 0; max-width: 680px; font-size: 18px; line-height: 1.7; color: #3F3D39">Afternoon teas, dinners, dances and markets at handpicked venues across Nottinghamshire, Leicestershire and Lincolnshire. Seats are limited, so book early.</p>
+<p style="margin: 0; max-width: 680px; font-size: 18px; line-height: 1.7; color: #3F3D39">Afternoon teas, dinners, dances and markets at handpicked venues across Nottinghamshire, Leicestershire and Lincolnshire. Pop the dates in your diary: venues are being confirmed now, so register your interest and you will be the first to hear when tickets go on sale.</p>
 </div>
 
 <div style="max-width: 1240px; margin: 0 auto; padding: 0 6%; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px">
@@ -1132,10 +1140,10 @@ img{max-width:100%}
 </div>
 <div style="flex: 999 1 380px; padding: 32px 36px; display: flex; flex-direction: column; gap: 10px; align-items: flex-start; justify-content: center">
 <h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 32px; line-height: 1.1">Mother’s Day Afternoon Tea</h2>
-<p style="margin: 0; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; color: #846638">Village hall to be confirmed</p>
+<p style="margin: 0; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; color: #846638">Date for your diary · Venue coming soon</p>
 <p style="margin: 0; font-size: 16px; line-height: 1.7; color: #3F3D39">Treat her to a beautiful afternoon tea with fresh flowers on every table.</p>
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px; margin-top: 8px">
-<a href="https://buytickets.at/taylorwoodevents" target="_blank" rel="noopener" data-tickets="Mother’s Day Afternoon Tea" style="font-size: 15px; text-decoration: none; color: #F6F3EE; background: #1F3A30; padding: 13px 24px">Book seats</a>
+<button type="button" class="wo-interest" data-event="Mother’s Day Afternoon Tea">Register your interest</button>
 <p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 20px; color: #1F1E1C">£45 per guest</p>
 </div>
 </div>
@@ -1153,10 +1161,10 @@ img{max-width:100%}
 </div>
 <div style="flex: 999 1 380px; padding: 32px 36px; display: flex; flex-direction: column; gap: 10px; align-items: flex-start; justify-content: center">
 <h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 32px; line-height: 1.1">Treachery at the Rectory</h2>
-<p style="margin: 0; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; color: #846638">The Old Rectory, Thurgarton</p>
+<p style="margin: 0; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; color: #846638">Date for your diary · Venue coming soon</p>
 <p style="margin: 0; font-size: 16px; line-height: 1.7; color: #3F3D39">An immersive evening for just twenty guests. You won’t watch the mystery unfold; you’ll live it, with a character to play, secrets to keep and a killer hiding somewhere around the candlelit table. Three courses and a welcome cocktail included.</p>
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px; margin-top: 8px">
-<a href="https://buytickets.at/taylorwoodevents" target="_blank" rel="noopener" data-tickets="Treachery at the Rectory" style="font-size: 15px; text-decoration: none; color: #F6F3EE; background: #1F3A30; padding: 13px 24px">Book seats</a>
+<button type="button" class="wo-interest" data-event="Treachery at the Rectory">Register your interest</button>
 <p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 20px; color: #1F1E1C">£95 per guest</p>
 </div>
 </div>
@@ -1174,10 +1182,10 @@ img{max-width:100%}
 </div>
 <div style="flex: 999 1 380px; padding: 32px 36px; display: flex; flex-direction: column; gap: 10px; align-items: flex-start; justify-content: center">
 <h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 32px; line-height: 1.1">Spring Tea Dance</h2>
-<p style="margin: 0; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; color: #846638">Thurgarton Village Hall · VE Day</p>
+<p style="margin: 0; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; color: #846638">VE Day · Venue coming soon</p>
 <p style="margin: 0; font-size: 16px; line-height: 1.7; color: #3F3D39">Celebrate VE Day with a 1940s tea dance: music from the era, a dance to learn, bunting, and afternoon tea served at your table.</p>
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px; margin-top: 8px">
-<a href="https://buytickets.at/taylorwoodevents" target="_blank" rel="noopener" data-tickets="Spring Tea Dance" style="font-size: 15px; text-decoration: none; color: #F6F3EE; background: #1F3A30; padding: 13px 24px">Book seats</a>
+<button type="button" class="wo-interest" data-event="Spring Tea Dance">Register your interest</button>
 <p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 20px; color: #1F1E1C">£30 per guest</p>
 </div>
 </div>
@@ -1186,7 +1194,7 @@ img{max-width:100%}
 
 <div class="ev" data-kind="retreat" style="background: #FFFFFF; display: flex; flex-wrap: wrap; align-items: stretch">
 
-<img src="images/photo-46.jpg" alt="Women meditating on yoga mats on the lawn of The Old Rectory in soft early morning light" style="display: block; flex: 1 1 340px; min-width: 0; min-height: 260px; width: 100%; object-fit: cover; object-position: 55% 60%">
+<img src="images/photo-46.jpg" alt="Women meditating on yoga mats on a garden lawn in soft early morning light" style="display: block; flex: 1 1 340px; min-width: 0; min-height: 260px; width: 100%; object-fit: cover; object-position: 55% 60%">
 
 <div style="flex: 0 0 130px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; padding: 28px 12px; border-right: 1px solid #EAE4D9">
 <p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 34px; line-height: 1; white-space: nowrap; color: #1F3A30">29–31</p>
@@ -1195,10 +1203,10 @@ img{max-width:100%}
 </div>
 <div style="flex: 999 1 380px; padding: 32px 36px; display: flex; flex-direction: column; gap: 10px; align-items: flex-start; justify-content: center">
 <h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 32px; line-height: 1.1">Restore at the Rectory</h2>
-<p style="margin: 0; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; color: #846638">The Old Rectory, Thurgarton · Bank holiday weekend</p>
+<p style="margin: 0; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; color: #846638">Bank holiday weekend · Venue coming soon</p>
 <p style="margin: 0; font-size: 16px; line-height: 1.7; color: #3F3D39">Two and a half days of yoga, sound baths, sauna and nourishing seasonal food. Arrive on Saturday morning, leave on Monday afternoon feeling completely restored. Twelve places only.</p>
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px; margin-top: 8px">
-<a href="#enquire" style="font-size: 15px; text-decoration: none; color: #F6F3EE; background: #1F3A30; padding: 13px 24px">Reserve a place</a>
+<button type="button" class="wo-interest" data-event="Restore at the Rectory">Register your interest</button>
 <p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 20px; color: #1F1E1C">From £895 per guest</p>
 </div>
 </div>
@@ -1215,10 +1223,10 @@ img{max-width:100%}
 </div>
 <div style="flex: 999 1 380px; padding: 32px 36px; display: flex; flex-direction: column; gap: 10px; align-items: flex-start; justify-content: center">
 <h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 32px; line-height: 1.1">Summer Soirée</h2>
-<p style="margin: 0; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; color: #846638">The Old Rectory, Thurgarton</p>
-<p style="margin: 0; font-size: 16px; line-height: 1.7; color: #3F3D39">A long summer evening of drinks, food and music under festoon lights in the Rectory gardens.</p>
+<p style="margin: 0; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; color: #846638">Date coming soon · Venue coming soon</p>
+<p style="margin: 0; font-size: 16px; line-height: 1.7; color: #3F3D39">A long summer evening of drinks, food and music under festoon lights in a beautiful garden.</p>
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px; margin-top: 8px">
-<a href="#enquire" style="font-size: 15px; text-decoration: none; color: #F6F3EE; background: #1F3A30; padding: 13px 24px">Register interest</a>
+<button type="button" class="wo-interest" data-event="Summer Soirée">Register your interest</button>
 <p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 20px; color: #1F1E1C">£60 per guest</p>
 </div>
 </div>
@@ -1227,7 +1235,7 @@ img{max-width:100%}
 
 <div class="ev" data-kind="evening" style="background: #FFFFFF; display: flex; flex-wrap: wrap; align-items: stretch">
 
-<img src="images/photo-47.jpg" alt="Guests in evening dress at the candlelit front door of The Old Rectory on a misty autumn evening" style="display: block; flex: 1 1 340px; min-width: 0; min-height: 260px; width: 100%; object-fit: cover; object-position: 55% 60%">
+<img src="images/photo-47.jpg" alt="Guests in evening dress at the candlelit front door of a country house on a misty autumn evening" style="display: block; flex: 1 1 340px; min-width: 0; min-height: 260px; width: 100%; object-fit: cover; object-position: 55% 60%">
 
 <div style="flex: 0 0 130px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; padding: 28px 12px; border-right: 1px solid #EAE4D9">
 <p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 52px; line-height: 1; color: #1F3A30">30</p>
@@ -1236,10 +1244,10 @@ img{max-width:100%}
 </div>
 <div style="flex: 999 1 380px; padding: 32px 36px; display: flex; flex-direction: column; gap: 10px; align-items: flex-start; justify-content: center">
 <h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 32px; line-height: 1.1">Requiem at the Rectory</h2>
-<p style="margin: 0; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; color: #846638">The Old Rectory, Thurgarton · Halloween</p>
+<p style="margin: 0; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; color: #846638">Halloween · Venue coming soon</p>
 <p style="margin: 0; font-size: 16px; line-height: 1.7; color: #3F3D39">A darker, candlelit murder mystery for Halloween, with just twenty guests. The house has a long memory, and before the night is out someone at the table will pay for it. A character to play, secrets to keep, three courses and a welcome cocktail.</p>
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px; margin-top: 8px">
-<a href="#enquire" style="font-size: 15px; text-decoration: none; color: #F6F3EE; background: #1F3A30; padding: 13px 24px">Register interest</a>
+<button type="button" class="wo-interest" data-event="Requiem at the Rectory">Register your interest</button>
 <p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 20px; color: #1F1E1C">£95 per guest</p>
 </div>
 </div>
@@ -1256,10 +1264,10 @@ img{max-width:100%}
 </div>
 <div style="flex: 999 1 380px; padding: 32px 36px; display: flex; flex-direction: column; gap: 10px; align-items: flex-start; justify-content: center">
 <h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 32px; line-height: 1.1">Christmas Market</h2>
-<p style="margin: 0; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; color: #846638">Venue to be confirmed</p>
+<p style="margin: 0; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; color: #846638">Date coming soon · Venue coming soon</p>
 <p style="margin: 0; font-size: 16px; line-height: 1.7; color: #3F3D39">Local makers, festive hampers, mulled wine and festive treats.</p>
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px; margin-top: 8px">
-<a href="#enquire" style="font-size: 15px; text-decoration: none; color: #F6F3EE; background: #1F3A30; padding: 13px 24px">Book a stall</a>
+<button type="button" class="wo-interest" data-event="Christmas Market">Register your interest</button>
 <p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 20px; color: #1F1E1C">Free entry</p>
 </div>
 </div>
@@ -1636,7 +1644,8 @@ img{max-width:100%}
 <a href="#enquire" style="font-size: 16px; text-decoration: none; color: #F6F3EE; background: #1F3A30; padding: 13px 26px; letter-spacing: 0.04em">Make an enquiry</a>
 </div>
 <div style="max-width: 820px; margin: 0 auto; padding: 120px 6% 96px; display: flex; flex-direction: column; gap: 16px"><p style="margin: 0; font-size: 12px; letter-spacing: 0.45em; text-transform: uppercase; color: #846638">Privacy</p><h1 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: clamp(38px, 4.4vw, 54px); line-height: 1.1">How we look after your information</h1><div style="width: 48px; height: 1px; background: #A8895A; margin: 8px 0"></div><p style="margin: 0; font-size: 17px; line-height: 1.75; color: #3F3D39">Taylor Wood Group Ltd, trading as Taylor Wood Events, is responsible for the personal information you share with us. This page explains what we collect, why, and the choices you have.</p><h2 style="margin: 32px 0 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 30px; line-height: 1.2">What we collect</h2><p style="margin: 0; font-size: 17px; line-height: 1.75; color: #3F3D39">When you send an enquiry: your name, your partner’s or company’s name, email address, phone number, event date, guest numbers, venue and message.</p><p style="margin: 0; font-size: 17px; line-height: 1.75; color: #3F3D39">When you order a gift: your details, and the name, delivery address and card message for the person receiving it.</p>
-<p style="margin: 0; font-size: 17px; line-height: 1.75; color: #3F3D39">When you join our guest list: your email address.</p><p style="margin: 0; font-size: 17px; line-height: 1.75; color: #3F3D39">When you book tickets: your name, email address and the dietary or allergy details you give us. Payments are handled by Stripe; we never see your full card details.</p><p style="margin: 0; font-size: 17px; line-height: 1.75; color: #3F3D39">For our wellness retreats only: the health information you give us in our booking questionnaire, which we collect only with your explicit consent.</p><h2 style="margin: 32px 0 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 30px; line-height: 1.2">Why we use it</h2><p style="margin: 0; font-size: 17px; line-height: 1.75; color: #3F3D39">To reply to your enquiry, plan and deliver your event, keep guests safe where food and drink are served, and keep the records the law requires. We only send news about our events if you have joined our guest list, and you can unsubscribe at any time.</p><h2 style="margin: 32px 0 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 30px; line-height: 1.2">Who we share it with</h2><p style="margin: 0; font-size: 17px; line-height: 1.75; color: #3F3D39">Only the services that help us run Taylor Wood, each acting on our instructions: Netlify, which hosts this website and its forms; Google, which provides our email; Ticket Tailor, our ticketing partner; and Stripe, which processes payments. Where it matters for your safety, we share dietary and allergy details with the venue or caterer for your event. Some of these services may store information outside the UK, with the safeguards UK law requires. We never sell your information.</p><h2 style="margin: 32px 0 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 30px; line-height: 1.2">How long we keep it</h2><p style="margin: 0; font-size: 17px; line-height: 1.75; color: #3F3D39">Enquiries that do not lead to a booking: up to two years. Booking and payment records: six years, for our accounts. Allergy and health details: deleted within three months of the event. Guest list: until you unsubscribe.</p><h2 style="margin: 32px 0 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 30px; line-height: 1.2">Your rights</h2><p style="margin: 0; font-size: 17px; line-height: 1.75; color: #3F3D39">You can ask for a copy of the information we hold about you, ask us to correct or delete it, or object to how we use it. Email <a href="mailto:hello@taylorwoodevents.co.uk">hello@taylorwoodevents.co.uk</a> and we will reply within one month. If you are unhappy with how we have handled your information, you can complain to the Information Commissioner’s Office at <a href="https://ico.org.uk" target="_blank" rel="noopener">ico.org.uk</a>.</p><h2 style="margin: 32px 0 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 30px; line-height: 1.2">Cookies</h2><p style="margin: 0; font-size: 17px; line-height: 1.75; color: #3F3D39">This website does not use tracking or advertising cookies. Our ticket checkout, run by Ticket Tailor, uses the cookies it needs to process your booking.</p><h2 style="margin: 32px 0 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 30px; line-height: 1.2">Contact</h2><p style="margin: 0; font-size: 17px; line-height: 1.75; color: #3F3D39">Taylor Wood Group Ltd, registered in England and Wales, company number 17608047, registered office 18 Priory Park, Thurgarton, Nottingham NG14 7HE. Email <a href="mailto:hello@taylorwoodevents.co.uk">hello@taylorwoodevents.co.uk</a>.</p><p style="margin: 0; font-size: 17px; line-height: 1.75; color: #3F3D39">Last updated December 2026.</p></div>
+<p style="margin: 0; font-size: 17px; line-height: 1.75; color: #3F3D39">When you join our guest list: your email address.</p>
+<p style="margin: 0; font-size: 17px; line-height: 1.75; color: #3F3D39">When you register interest in an event: your name, email address, the event and how many guests.</p><p style="margin: 0; font-size: 17px; line-height: 1.75; color: #3F3D39">When you book tickets: your name, email address and the dietary or allergy details you give us. Payments are handled by Stripe; we never see your full card details.</p><p style="margin: 0; font-size: 17px; line-height: 1.75; color: #3F3D39">For our wellness retreats only: the health information you give us in our booking questionnaire, which we collect only with your explicit consent.</p><h2 style="margin: 32px 0 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 30px; line-height: 1.2">Why we use it</h2><p style="margin: 0; font-size: 17px; line-height: 1.75; color: #3F3D39">To reply to your enquiry, plan and deliver your event, keep guests safe where food and drink are served, and keep the records the law requires. We only send news about our events if you have joined our guest list, and you can unsubscribe at any time.</p><h2 style="margin: 32px 0 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 30px; line-height: 1.2">Who we share it with</h2><p style="margin: 0; font-size: 17px; line-height: 1.75; color: #3F3D39">Only the services that help us run Taylor Wood, each acting on our instructions: Netlify, which hosts this website and its forms; Google, which provides our email; Ticket Tailor, our ticketing partner; and Stripe, which processes payments. Where it matters for your safety, we share dietary and allergy details with the venue or caterer for your event. Some of these services may store information outside the UK, with the safeguards UK law requires. We never sell your information.</p><h2 style="margin: 32px 0 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 30px; line-height: 1.2">How long we keep it</h2><p style="margin: 0; font-size: 17px; line-height: 1.75; color: #3F3D39">Enquiries that do not lead to a booking: up to two years. Booking and payment records: six years, for our accounts. Allergy and health details: deleted within three months of the event. Event interest: until that event has taken place. Guest list: until you unsubscribe.</p><h2 style="margin: 32px 0 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 30px; line-height: 1.2">Your rights</h2><p style="margin: 0; font-size: 17px; line-height: 1.75; color: #3F3D39">You can ask for a copy of the information we hold about you, ask us to correct or delete it, or object to how we use it. Email <a href="mailto:hello@taylorwoodevents.co.uk">hello@taylorwoodevents.co.uk</a> and we will reply within one month. If you are unhappy with how we have handled your information, you can complain to the Information Commissioner’s Office at <a href="https://ico.org.uk" target="_blank" rel="noopener">ico.org.uk</a>.</p><h2 style="margin: 32px 0 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 30px; line-height: 1.2">Cookies</h2><p style="margin: 0; font-size: 17px; line-height: 1.75; color: #3F3D39">This website does not use tracking or advertising cookies. Our ticket checkout, run by Ticket Tailor, uses the cookies it needs to process your booking.</p><h2 style="margin: 32px 0 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 30px; line-height: 1.2">Contact</h2><p style="margin: 0; font-size: 17px; line-height: 1.75; color: #3F3D39">Taylor Wood Group Ltd, registered in England and Wales, company number 17608047, registered office 18 Priory Park, Thurgarton, Nottingham NG14 7HE. Email <a href="mailto:hello@taylorwoodevents.co.uk">hello@taylorwoodevents.co.uk</a>.</p><p style="margin: 0; font-size: 17px; line-height: 1.75; color: #3F3D39">Last updated December 2026.</p></div>
 <div style="background: #1F1E1C; color: #F6F3EE; padding: 72px 6% 40px; display: flex; flex-direction: column; gap: 48px">
 <div style="max-width: 1180px; width: 100%; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 40px 64px; justify-content: space-between">
 <div style="flex: 1 1 240px; display: flex; flex-direction: column; gap: 16px; align-items: flex-start">
@@ -1667,6 +1676,23 @@ img{max-width:100%}
 </div>
 
 </section>
+<div id="wo-modal" hidden role="dialog" aria-modal="true" aria-labelledby="wo-m-title">
+<form class="box" id="wo-m-form" novalidate>
+<p style="margin: 0; font-size: 12px; letter-spacing: 0.45em; text-transform: uppercase; color: #846638">Register your interest</p>
+<h2 id="wo-m-title" style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 32px; line-height: 1.15"></h2>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3F3D39">Leave your details and we will let you know as soon as the venue is confirmed and tickets go on sale. There is no commitment.</p>
+<input type="hidden" name="event" id="wo-m-event">
+<p hidden><label>Leave this empty <input name="bot-field"></label></p>
+<div><label for="wo-m-name">Your name</label><input type="text" id="wo-m-name" name="name" required autocomplete="name"></div>
+<div><label for="wo-m-email">Email address</label><input type="email" id="wo-m-email" name="email" required autocomplete="email"></div>
+<div><label for="wo-m-guests">How many guests?</label><select id="wo-m-guests" name="guests"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6 or more</option></select></div>
+<div class="row"><input type="checkbox" id="wo-m-list" name="guest_list" value="yes" style="margin-top: 4px"><label for="wo-m-list" style="font-size: 15px; letter-spacing: 0; text-transform: none; color: #3F3D39">Also add me to the Taylor Wood guest list for news of other events. You can unsubscribe at any time.</label></div>
+<div style="display: flex; gap: 12px; flex-wrap: wrap; margin-top: 6px"><button type="submit" class="wo-interest" id="wo-m-send">Register my interest</button><button type="button" id="wo-m-close" style="font: inherit; font-size: 15px; background: none; border: 1px solid #1F3A30; color: #1F3A30; padding: 12px 22px; cursor: pointer">Close</button></div>
+<p id="wo-m-note" hidden style="margin: 0; font-size: 15px; line-height: 1.6; color: #1F3A30"></p>
+<p style="margin: 0; font-size: 13px; line-height: 1.6; color: #5F5C56">We use your details only to tell you about this event. See our <a href="#privacy" style="color: inherit">privacy notice</a>.</p>
+</form>
+</div>
+<form name="event-interest" data-netlify="true" netlify-honeypot="bot-field" hidden><input name="event"><input name="name"><input name="email" type="email"><input name="guests"><input name="guest_list"><input name="bot-field"></form>
 <form name="guest-list" data-netlify="true" netlify-honeypot="bot-field" hidden><input name="email" type="email"><input name="bot-field"></form>
 <script>
 console.log('%cI know. I can\'t believe I\'ve created this either. Katie x','font-family: Georgia, serif; font-size: 15px; color: #1F3A30');
@@ -1737,6 +1763,40 @@ const gcMq = window.matchMedia('(max-width: 760px)');
 const gcSet = () => document.querySelectorAll('.gc-inside').forEach(d => d.open = !gcMq.matches);
 gcMq.addEventListener('change', gcSet); gcSet();
 document.querySelectorAll('[data-gc-jump]').forEach(a => a.addEventListener('click', ev => { ev.preventDefault(); document.getElementById(a.dataset.gcJump).scrollIntoView({behavior: 'smooth'}); }));
+}
+
+{ const md = document.getElementById('wo-modal'), mf = document.getElementById('wo-m-form'), note = document.getElementById('wo-m-note'), send = document.getElementById('wo-m-send');
+  let last = null;
+  const close = () => { md.hidden = true; document.body.style.overflow = ''; if (last) last.focus(); };
+  document.querySelectorAll('.wo-interest[data-event]').forEach(b => b.addEventListener('click', () => {
+    last = b; mf.reset(); note.hidden = true; send.disabled = false; send.hidden = false;
+    document.getElementById('wo-m-event').value = b.dataset.event;
+    document.getElementById('wo-m-title').textContent = b.dataset.event;
+    md.hidden = false; document.body.style.overflow = 'hidden';
+    document.getElementById('wo-m-name').focus();
+  }));
+  document.getElementById('wo-m-close').addEventListener('click', close);
+  md.addEventListener('click', e => { if (e.target === md) close(); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && !md.hidden) close(); });
+  mf.addEventListener('submit', async e => {
+    e.preventDefault();
+    const nm = document.getElementById('wo-m-name'), em = document.getElementById('wo-m-email');
+    if (!nm.value.trim()) { nm.reportValidity(); return; }
+    if (!em.value || !em.checkValidity()) { em.reportValidity(); return; }
+    send.disabled = true;
+    const data = {'form-name': 'event-interest', event: document.getElementById('wo-m-event').value, name: nm.value.trim(), email: em.value, guests: document.getElementById('wo-m-guests').value, guest_list: document.getElementById('wo-m-list').checked ? 'yes' : 'no'};
+    try {
+      const res = await fetch('/', {method: 'POST', headers: {'Content-Type': 'application/x-www-form-urlencoded'}, body: new URLSearchParams(data).toString()});
+      if (!res.ok || res.redirected) throw new Error(res.status);
+      if (data.guest_list === 'yes') fetch('/', {method: 'POST', headers: {'Content-Type': 'application/x-www-form-urlencoded'}, body: new URLSearchParams({'form-name': 'guest-list', email: data.email}).toString()});
+      note.textContent = 'Thank you. You are on the list for ' + data.event + ', and we will be in touch as soon as tickets are available.';
+      send.hidden = true;
+    } catch (err) {
+      note.textContent = 'Sorry, that did not go through. Please email hello@taylorwoodevents.co.uk.';
+      send.disabled = false;
+    }
+    note.hidden = false;
+  });
 }
 </script>
 </body>
