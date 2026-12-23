@@ -1,3 +1,50 @@
 [build]
   command = "rm -rf _site && mkdir _site && cp index.html _site/ && cp -r images _site/"
   publish = "_site"
+
+# Every page lives in index.html. These rewrites serve it at each page's own address,
+# so Cloudflare Web Analytics and search engines see /weddings, /about and so on separately.
+[[redirects]]
+  from = "/weddings"
+  to = "/index.html"
+  status = 200
+[[redirects]]
+  from = "/celebrations"
+  to = "/index.html"
+  status = 200
+[[redirects]]
+  from = "/corporate"
+  to = "/index.html"
+  status = 200
+[[redirects]]
+  from = "/gifts"
+  to = "/index.html"
+  status = 200
+[[redirects]]
+  from = "/whats-on"
+  to = "/index.html"
+  status = 200
+[[redirects]]
+  from = "/about"
+  to = "/index.html"
+  status = 200
+[[redirects]]
+  from = "/enquire"
+  to = "/index.html"
+  status = 200
+[[redirects]]
+  from = "/privacy"
+  to = "/index.html"
+  status = 200
+[[redirects]]
+  from = "/booking-terms"
+  to = "/index.html"
+  status = 200
+[[redirects]]
+  from = "/home"
+  to = "/"
+  status = 301
+[[redirects]]
+  from = "/kitchen-garden"
+  to = "/"
+  status = 302
