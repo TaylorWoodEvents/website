@@ -9,19 +9,20 @@ Live address (once connected): https://taylorwoodevents.co.uk
 | File or folder | What it is |
 | --- | --- |
 | `index.html` | The whole site: every page lives in this one file and is shown by the menu (Home, Weddings, Celebrations, Corporate, Kitchen Garden, What's on, About, Enquire), plus Booking terms and Privacy from the footer |
+| `build.mjs` | Builds the published pages, and holds each page's Google title and description, the business details and confirmed events for search |
 | `images/` | Photos used on the site (photo-01 to photo-50, plus the logo files) |
 
 ## How changes are made
 
 1. Make the change to the files (for example `index.html` or a photo in `images/`).
 2. Save it to GitHub on the `main` branch.
-3. Netlify publishes the new version automatically within a minute or two. Only `index.html` and `images/` are published (see `netlify.toml`).
+3. Netlify publishes the new version automatically within a minute or two. Netlify runs `build.mjs`, which splits `index.html` into one file per page and adds the sitemap.
 
 Every change is kept in the history, so anything can be undone.
 
 ## Status
 
-The site is still in draft and is hidden from search engines (`noindex` in `index.html`). Remove that line at launch (target 27 December 2026).
+The site went live on 21 December 2026 and is open to search engines.
 
 Updated 5 December 2026 (evening): the agreed brand logo is on every page (`images/logo.svg`, with `logo-on-charcoal.svg` for the footer and `logo-mark.svg` for phones) and the monogram is the browser icon (`images/favicon.svg`, `apple-touch-icon.png`). Concierge items show no prices (quote on request). The Spring Tea Dance is on Saturday 8 May 2027, VE Day. 50 photos. Business phone 0115 654 4151 (tel:+441156544151) is in every footer and on the Enquire page, with opening hours.
 

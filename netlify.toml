@@ -1,45 +1,9 @@
 [build]
-  command = "rm -rf _site && mkdir _site && cp index.html _site/ && cp -r images _site/"
+  command = "node build.mjs"
   publish = "_site"
 
-# Every page lives in index.html. These rewrites serve it at each page's own address,
-# so Cloudflare Web Analytics and search engines see /weddings, /about and so on separately.
-[[redirects]]
-  from = "/weddings"
-  to = "/index.html"
-  status = 200
-[[redirects]]
-  from = "/celebrations"
-  to = "/index.html"
-  status = 200
-[[redirects]]
-  from = "/corporate"
-  to = "/index.html"
-  status = 200
-[[redirects]]
-  from = "/gifts"
-  to = "/index.html"
-  status = 200
-[[redirects]]
-  from = "/whats-on"
-  to = "/index.html"
-  status = 200
-[[redirects]]
-  from = "/about"
-  to = "/index.html"
-  status = 200
-[[redirects]]
-  from = "/enquire"
-  to = "/index.html"
-  status = 200
-[[redirects]]
-  from = "/privacy"
-  to = "/index.html"
-  status = 200
-[[redirects]]
-  from = "/booking-terms"
-  to = "/index.html"
-  status = 200
+# build.mjs splits index.html into one file per page (weddings.html serves /weddings and so on),
+# each with its own title, description and content for search engines.
 [[redirects]]
   from = "/home"
   to = "/"
