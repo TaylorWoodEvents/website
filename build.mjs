@@ -6,13 +6,13 @@ import { readFileSync, writeFileSync, rmSync, mkdirSync, cpSync } from 'node:fs'
 const SITE = 'https://taylorwoodevents.co.uk';
 const PAGES = {
   'home': ['Wedding and Event Planners in Nottinghamshire · Taylor Wood Events',
-    'Taylor Wood Events plans and styles weddings, private celebrations and corporate events across Nottinghamshire, Leicestershire and Lincolnshire, and further afield.'],
+    'Taylor Wood Events plans and styles weddings, private celebrations and corporate events across Nottinghamshire, Leicestershire, Lincolnshire and Derbyshire.'],
   'weddings': ['Wedding Planners in Nottinghamshire · Taylor Wood Events',
-    'Full, partial and on the day wedding planning across Nottinghamshire, Leicestershire and Lincolnshire, with destination weddings by arrangement.'],
+    'Full, partial and on the day wedding planning across Nottinghamshire, Leicestershire, Lincolnshire and Derbyshire. Destination weddings by arrangement.'],
   'celebrations': ['Private Party Planners in Nottinghamshire · Taylor Wood Events',
     'Dinner parties, milestone birthdays, anniversaries and murder mystery evenings, planned, styled and hosted for you across the East Midlands.'],
   'corporate': ['Corporate Event Planners in the East Midlands · Taylor Wood Events',
-    'Christmas and summer parties, client dinners and away days, planned end to end for businesses in Nottinghamshire, Leicestershire and Lincolnshire.'],
+    'Christmas and summer parties, client dinners and away days, planned end to end for businesses in Nottingham, Leicester, Lincoln, Derby and beyond.'],
   'gifts': ['Luxury Celebration Hampers, Hand Delivered · Taylor Wood Events',
     'Celebration hampers packed by hand in willow, sealed with our monogram and delivered across Nottinghamshire, Lincolnshire and Leicestershire.'],
   'whats-on': ['Afternoon Teas and Murder Mystery Events 2027 · Taylor Wood Events',
@@ -20,7 +20,7 @@ const PAGES = {
   'about': ['About Us · Taylor Wood Events',
     'Meet the two founders of Taylor Wood Events, an independent event design and management company in Nottinghamshire.'],
   'enquire': ['Make an Enquiry · Taylor Wood Events',
-    'Tell us about your wedding, celebration or corporate event in Nottinghamshire, Leicestershire or Lincolnshire.'],
+    'Tell us about your wedding, celebration or corporate event in Nottinghamshire, Leicestershire, Lincolnshire or Derbyshire.'],
   'booking-terms': ['Booking Terms · Taylor Wood Events', 'Booking terms for Taylor Wood Events ticketed events.'],
   'privacy': ['Privacy Policy · Taylor Wood Events', 'How Taylor Wood Events looks after your information.'],
 };
@@ -31,7 +31,7 @@ const business = {
   description: PAGES.home[1], logo: SITE + '/images/og-image.png', image: SITE + '/images/og-image.png',
   telephone: '+441156544151', email: 'hello@taylorwoodevents.co.uk',
   address: { '@type': 'PostalAddress', addressRegion: 'Nottinghamshire', addressCountry: 'GB' },
-  areaServed: ['Nottinghamshire', 'Leicestershire', 'Lincolnshire'].map(name => ({ '@type': 'AdministrativeArea', name })),
+  areaServed: ['Nottinghamshire', 'Leicestershire', 'Lincolnshire', 'Derbyshire'].map(name => ({ '@type': 'AdministrativeArea', name })),
   openingHoursSpecification: [
     { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], opens: '08:00', closes: '17:30' },
     { '@type': 'OpeningHoursSpecification', dayOfWeek: 'Saturday', opens: '08:00', closes: '14:00' }],
