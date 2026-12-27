@@ -48,6 +48,26 @@ img{max-width:100%}
 .tw-kg-hero{background-image:linear-gradient(180deg, rgba(14,20,24,0.62) 0%, rgba(14,20,24,0.42) 38%, rgba(14,20,24,0) 60%), url(/images/photo-05.jpg);background-size:cover;background-position:center 25%}
 .pill{min-height:44px;font-size:15px;letter-spacing:.04em;padding:10px 22px;border:1px solid #CFC7B8;background:transparent;color:#1F1E1C;cursor:pointer}
 .pill.on{background:#1F3A30;border-color:#1F3A30;color:#F6F3EE}
+.ef-box{background:#FFFFFF;padding:44px 6%;display:flex;flex-direction:column;gap:28px}
+.ef-col{display:flex;flex-direction:column;gap:12px}
+.ef-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:20px}
+.ef-group[hidden]{display:none!important}
+.ef-chk{display:flex;align-items:center;gap:10px;font-size:16px;color:#3F3D39;cursor:pointer}
+.ef-chk input{width:18px;height:18px;accent-color:#1F3A30;margin:0}
+.ef-f{display:flex;flex-direction:column;gap:8px}
+.ef-full{grid-column:1/-1}
+.ef-l{margin:0;font-size:13px;letter-spacing:.15em;text-transform:uppercase;color:#5F5C56}
+.ef-pills{display:flex;flex-wrap:wrap;gap:10px}
+.ef-intro{margin:4px 0 0;font-size:16px;line-height:1.6;color:#3F3D39}
+.ef-i{min-height:50px;padding:0 16px;border:1px solid #CFC7B8;background:#FFFFFF;font-size:16px;color:#1F1E1C;font-family:inherit;width:100%;box-sizing:border-box}
+.ef-s{padding:0 12px}
+.ef-t{padding:14px 16px;line-height:1.6;resize:vertical}
+.ef-i:focus{outline:2px solid #1F3A30;outline-offset:1px}
+.ef-note{margin:0;font-size:14px;line-height:1.55;color:#5F5C56}
+.ef-note a{color:#1F3A30}
+.ef-send{display:flex;flex-wrap:wrap;align-items:center;gap:16px 24px}
+.ef-send p{margin:0;font-size:14px;color:#5F5C56}
+#enq-send{min-height:52px;padding:0 34px;border:0;background:#1F3A30;color:#F6F3EE;font-family:'Jost',sans-serif;font-size:16px;letter-spacing:.04em;cursor:pointer}
 .pg[hidden],.ev[hidden],[hidden]{display:none!important}
 @media(max-width:760px){
 .tw-logo{width:96px!important;height:96px!important;gap:4px!important}
@@ -282,7 +302,7 @@ img{max-width:100%}
 <div class="tw-wed-hero" style="background-color: #3B3A36; height: 720px; position: relative; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 20px; padding: 80px 6% 0; box-sizing: border-box; text-align: center">
 <p style="margin: 0; font-size: 12px; letter-spacing: 0.45em; text-transform: uppercase; color: #F6F3EE; padding-left: 0.45em">Weddings</p>
 <h1 style="margin: 0; max-width: 900px; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: clamp(40px, 5.2vw, 70px); line-height: 1.06; color: #F6F3EE; text-shadow: 0 1px 18px rgba(14,20,24,0.35)">A wedding that feels <span style="font-style: italic">entirely</span> yours</h1>
-<a href="/enquire" style="margin-top: 6px; font-size: 16px; text-decoration: none; color: #F6F3EE; background: #1F3A30; padding: 16px 30px">Begin planning</a>
+<a href="/enquire?type=wedding" style="margin-top: 6px; font-size: 16px; text-decoration: none; color: #F6F3EE; background: #1F3A30; padding: 16px 30px">Begin planning</a>
 </div>
 
 <div style="max-width: 980px; margin: 0 auto; padding: 96px 6% 72px; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 18px">
@@ -308,7 +328,7 @@ img{max-width:100%}
 <p style="margin: 0; font-size: 16px; line-height: 1.7; color: #3F3D39">We take care of everything: venue search, suppliers, design, menus, timings and the day itself.</p>
 <p style="margin: 4px 0 0; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 20px; color: #846638">Fees from £8,500</p>
 <p style="margin: 0; font-size: 14px; line-height: 1.6; color: #5F5C56">12% of your overall wedding budget, or £8,500, whichever is greater</p>
-<a href="/enquire" style="margin-top: 6px; font-size: 15px; letter-spacing: 0.04em; color: #1F3A30">Enquire about full planning</a>
+<a href="/enquire?type=wedding&amp;planning=Full" style="margin-top: 6px; font-size: 15px; letter-spacing: 0.04em; color: #1F3A30">Enquire about full planning</a>
 </div>
 </div>
 <div style="background: #FFFFFF; display: flex; flex-direction: column">
@@ -317,7 +337,7 @@ img{max-width:100%}
 <h3 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 30px; line-height: 1.1">Partial planning</h3>
 <p style="margin: 0; font-size: 16px; line-height: 1.7; color: #3F3D39">You have the venue and the vision. We shape the design, bring in our trusted suppliers and pull it all together.</p>
 <p style="margin: 4px 0 0; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 20px; color: #846638">Fees from £4,500</p>
-<a href="/enquire" style="margin-top: 6px; font-size: 15px; letter-spacing: 0.04em; color: #1F3A30">Enquire about partial planning</a>
+<a href="/enquire?type=wedding&amp;planning=Partial" style="margin-top: 6px; font-size: 15px; letter-spacing: 0.04em; color: #1F3A30">Enquire about partial planning</a>
 </div>
 </div>
 <div style="background: #FFFFFF; display: flex; flex-direction: column">
@@ -326,7 +346,7 @@ img{max-width:100%}
 <h3 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 30px; line-height: 1.1">On the day direction</h3>
 <p style="margin: 0; font-size: 16px; line-height: 1.7; color: #3F3D39">We step in from eight weeks out, take ownership of the plan and run the day so you never have to.</p>
 <p style="margin: 4px 0 0; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 20px; color: #846638">Fees from £2,250</p>
-<a href="/enquire" style="margin-top: 6px; font-size: 15px; letter-spacing: 0.04em; color: #1F3A30">Enquire about on the day</a>
+<a href="/enquire?type=wedding&amp;planning=On%20the%20day" style="margin-top: 6px; font-size: 15px; letter-spacing: 0.04em; color: #1F3A30">Enquire about on the day</a>
 </div>
 </div>
 </div>
@@ -341,7 +361,7 @@ img{max-width:100%}
 <div style="width: 48px; height: 1px; background: #A8895A; margin: 4px 0"></div>
 <p style="margin: 0; font-size: 17px; line-height: 1.75; color: #3F3D39">Not every wedding needs two hundred guests. Our intimate weddings bring the same level of design and care to celebrations of up to fifty guests, in beautiful country houses, gardens and village settings across Nottinghamshire, Leicestershire, Lincolnshire and Derbyshire.</p><!-- Venue partners: to be added -->
 <p style="margin: 4px 0 0; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 20px; color: #846638">Fees from £5,500</p>
-<a href="/enquire" style="margin-top: 8px; font-size: 16px; text-decoration: none; color: #F6F3EE; background: #1F3A30; padding: 15px 28px">Ask about intimate weddings</a>
+<a href="/enquire?type=wedding&amp;planning=An%20intimate" style="margin-top: 8px; font-size: 16px; text-decoration: none; color: #F6F3EE; background: #1F3A30; padding: 15px 28px">Ask about intimate weddings</a>
 </div>
 <img src="/images/photo-16.jpg" alt="A long candlelit table set for an intimate wedding under the canopy of an old oak tree in an English garden" style="display: block; flex: 1 1 420px; aspect-ratio: 5 / 4; min-width: 0; width: 100%; object-fit: cover; object-position: center 60%">
 </div>
@@ -434,7 +454,7 @@ img{max-width:100%}
 </div>
 <div style="background: #1F3A30; color: #F6F3EE; padding: 72px 6%; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 24px 48px; text-align: center">
 <p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: clamp(28px, 3vw, 38px); line-height: 1.2">Ready to start planning? <span style="font-style: italic; color: #C9AE80">Let’s begin with a conversation.</span></p>
-<a href="/enquire" style="font-size: 16px; text-decoration: none; color: #1F3A30; background: #F6F3EE; padding: 16px 32px">Begin planning</a>
+<a href="/enquire?type=wedding" style="font-size: 16px; text-decoration: none; color: #1F3A30; background: #F6F3EE; padding: 16px 32px">Begin planning</a>
 </div>
 
 <div style="background: #1F1E1C; color: #F6F3EE; padding: 72px 6% 40px; display: flex; flex-direction: column; gap: 48px">
@@ -490,7 +510,7 @@ img{max-width:100%}
 <div class="tw-cel-hero" style="background-color: #3B3A36; height: 720px; position: relative; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 20px; padding: 80px 6% 0; box-sizing: border-box; text-align: center">
 <p style="margin: 0; font-size: 12px; letter-spacing: 0.45em; text-transform: uppercase; color: #F6F3EE; padding-left: 0.45em">Private celebrations</p>
 <h1 style="margin: 0; max-width: 900px; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: clamp(40px, 5.2vw, 70px); line-height: 1.06; color: #F6F3EE; text-shadow: 0 1px 18px rgba(14,20,24,0.35)">Gatherings worth <span style="font-style: italic">remembering</span></h1>
-<a href="/enquire" style="margin-top: 6px; font-size: 16px; text-decoration: none; color: #F6F3EE; background: #1F3A30; padding: 16px 30px">Plan a celebration</a>
+<a href="/enquire?type=celebration" style="margin-top: 6px; font-size: 16px; text-decoration: none; color: #F6F3EE; background: #1F3A30; padding: 16px 30px">Plan a celebration</a>
 </div>
 
 <div style="max-width: 980px; margin: 0 auto; padding: 96px 6% 72px; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 18px">
@@ -645,7 +665,7 @@ img{max-width:100%}
 <div class="tw-corp-hero" style="background-color: #3B3A36; height: 720px; position: relative; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 20px; padding: 80px 6% 0; box-sizing: border-box; text-align: center">
 <p style="margin: 0; font-size: 12px; letter-spacing: 0.45em; text-transform: uppercase; color: #F6F3EE; padding-left: 0.45em">Corporate events</p>
 <h1 style="margin: 0; max-width: 900px; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: clamp(40px, 5.2vw, 70px); line-height: 1.06; color: #F6F3EE; text-shadow: 0 1px 18px rgba(14,20,24,0.35)">Occasions that <span style="font-style: italic">reflect</span> your business</h1>
-<a href="/enquire" style="margin-top: 6px; font-size: 16px; text-decoration: none; color: #F6F3EE; background: #1F3A30; padding: 16px 30px">Discuss your event</a>
+<a href="/enquire?type=corporate" style="margin-top: 6px; font-size: 16px; text-decoration: none; color: #F6F3EE; background: #1F3A30; padding: 16px 30px">Discuss your event</a>
 </div>
 
 <div style="padding: 96px 0; display: flex; flex-direction: column; gap: 48px">
@@ -748,13 +768,13 @@ img{max-width:100%}
 <h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: clamp(30px, 3.2vw, 44px); line-height: 1.15">Every detail <span style="font-style: italic">on brand</span></h2>
 <div style="width: 48px; height: 1px; background: #A8895A; margin: 4px 0"></div>
 <p style="margin: 0; font-size: 17px; line-height: 1.75; color: #3F3D39">From custom menus and table plans to signage and gifts, we weave your brand through the event without ever making it feel corporate.</p><p style="margin: 0; font-size: 17px; line-height: 1.75; color: #3F3D39">Tell us your date, numbers and budget, and we will come back with a proposal within two working days.</p>
-<a href="/enquire" style="margin-top: 8px; font-size: 16px; text-decoration: none; color: #F6F3EE; background: #1F3A30; padding: 15px 28px">Request a proposal</a>
+<a href="/enquire?type=corporate" style="margin-top: 8px; font-size: 16px; text-decoration: none; color: #F6F3EE; background: #1F3A30; padding: 15px 28px">Request a proposal</a>
 </div>
 </div>
 </div>
 <div style="background: #1F3A30; color: #F6F3EE; padding: 72px 6%; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 24px 48px; text-align: center">
 <p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: clamp(28px, 3vw, 38px); line-height: 1.2">Planning your 2027 Christmas party? <span style="font-style: italic; color: #C9AE80">Dates are already being booked.</span></p>
-<a href="/enquire" style="font-size: 16px; text-decoration: none; color: #1F3A30; background: #F6F3EE; padding: 16px 32px">Request a proposal</a>
+<a href="/enquire?type=corporate" style="font-size: 16px; text-decoration: none; color: #1F3A30; background: #F6F3EE; padding: 16px 32px">Request a proposal</a>
 </div>
 
 <div style="background: #1F1E1C; color: #F6F3EE; padding: 72px 6% 40px; display: flex; flex-direction: column; gap: 48px">
@@ -990,7 +1010,7 @@ img{max-width:100%}
 <p style="margin: 0; font-size: 16px; line-height: 1.7; color: #3F3D39">A small but beautifully formed gesture. The Petite Celebration Hamper is made for congratulations, thank yous and little moments that deserve to be marked properly.</p>
 <details class="gc-inside" open><summary>What&#8217;s inside</summary><ul><li>14&quot; double steamed willow hamper with leather straps</li><li>Premium alcohol free sparkling wine (75cl)<span class="gc-ast">*</span></li><li>Luxury British chocolates</li><li>All butter shortbread</li><li>A handwritten card, sealed with our monogram</li></ul></details>
 <p style="margin: 0; font-size: 14px; line-height: 1.6; color: #3F3D39; font-style: italic">Made to order and delivered within 3 working days.</p>
-<a href="/enquire" class="gc-btn">Order or enquire</a>
+<a href="/enquire?type=gift&amp;hamper=Petite" class="gc-btn">Order or enquire</a>
 </div>
 </article>
 <!-- Product: Classic Celebration Hamper -->
@@ -1005,7 +1025,7 @@ img{max-width:100%}
 <p style="margin: 0; font-size: 16px; line-height: 1.7; color: #3F3D39">Our signature hamper for engagements, anniversaries and milestone birthdays. Generous, elegant and made to be shared.</p>
 <details class="gc-inside" open><summary>What&#8217;s inside</summary><ul><li>18&quot; double steamed willow hamper with leather straps</li><li>Premium alcohol free sparkling wine (75cl)<span class="gc-ast">*</span></li><li>Hand cooked sea salted crisps</li><li>Luxury British chocolate truffles</li><li>Artisan biscuits and a sweet preserve</li><li>Salted caramel fudge</li><li>A handwritten card, sealed with our monogram</li></ul></details>
 <p style="margin: 0; font-size: 14px; line-height: 1.6; color: #3F3D39; font-style: italic">Made to order and delivered within 3 working days.</p>
-<a href="/enquire" class="gc-btn">Order or enquire</a>
+<a href="/enquire?type=gift&amp;hamper=Classic" class="gc-btn">Order or enquire</a>
 </div>
 </article>
 <!-- Product: Grand Celebration Hamper -->
@@ -1020,7 +1040,7 @@ img{max-width:100%}
 <p style="margin: 0; font-size: 16px; line-height: 1.7; color: #3F3D39">For the moments that call for something truly memorable. A generous hamper lined in bottle green, filled with the finest treats to share and savour.</p>
 <details class="gc-inside" open><summary>What&#8217;s inside</summary><ul><li>22&quot; double steamed willow hamper with bottle green lining</li><li>Two bottles of premium alcohol free sparkling wine (75cl)<span class="gc-ast">*</span></li><li>Olives and roasted nuts</li><li>A selection of luxury British chocolates and truffles</li><li>Artisan cheese biscuits, chutney and savoury nibbles</li><li>Shortbread, fudge and a sweet preserve</li><li>Loose leaf tea</li><li>A handwritten card, sealed with our monogram</li></ul></details>
 <p style="margin: 0; font-size: 14px; line-height: 1.6; color: #3F3D39; font-style: italic">Made to order and delivered within 3 working days.</p>
-<a href="/enquire" class="gc-btn">Order or enquire</a>
+<a href="/enquire?type=gift&amp;hamper=Grand" class="gc-btn">Order or enquire</a>
 </div>
 </article>
 <!-- Product: Deluxe Grand Celebration -->
@@ -1035,7 +1055,7 @@ img{max-width:100%}
 <p style="margin: 0; font-size: 16px; line-height: 1.7; color: #3F3D39">The perfect start to a celebration weekend. Whether it is a hen party, a milestone birthday or friends gathering for the weekend, the Deluxe Grand Celebration arrives ready to open, so the celebrations begin the moment it is through the door.</p>
 <details class="gc-inside" open><summary>What&#8217;s inside</summary><ul><li>Our largest double steamed willow trunk</li><li>Alcohol free sparkling wine to toast your arrival<span class="gc-ast">*</span></li><li>A grazing selection of British cheeses, charcuterie, crackers and chutney</li><li>Posh crisps, olives and savoury nibbles</li><li>Sweet treats to share: chocolates, brownies and fudge</li><li>A handwritten welcome card, sealed with our monogram</li></ul></details>
 <p style="margin: 0; font-size: 14px; line-height: 1.6; color: #3F3D39; font-style: italic">For gatherings of six to twelve, delivered to your home or holiday house. Please order at least 5 days ahead.</p>
-<a href="/enquire" class="gc-btn">Order or enquire</a>
+<a href="/enquire?type=gift&amp;hamper=Deluxe" class="gc-btn">Order or enquire</a>
 </div>
 </article></div>
 <p class="gc-footnote"><span class="gc-ast">*</span> Every hamper currently comes with premium alcohol free sparkling wine. Champagne and English sparkling wine options are <span style="font-style: italic">coming soon</span>.</p>
@@ -1082,7 +1102,7 @@ img{max-width:100%}
 
 <div style="background: #1F3A30; color: #F6F3EE; padding: 72px 6%; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 24px 48px; text-align: center">
 <p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: clamp(28px, 3vw, 38px); line-height: 1.2">Someone to celebrate? <span style="font-style: italic">We will take care of it.</span></p>
-<a href="/enquire" style="font-size: 16px; text-decoration: none; color: #1F3A30; background: #F6F3EE; padding: 16px 32px">Order or enquire</a>
+<a href="/enquire?type=gift" style="font-size: 16px; text-decoration: none; color: #1F3A30; background: #F6F3EE; padding: 16px 32px">Order or enquire</a>
 <a href="mailto:hello@taylorwoodevents.co.uk?subject=Gift%20order" style="font-size: 16px; color: #F6F3EE">or email hello@taylorwoodevents.co.uk</a>
 </div>
 <div style="background: #1F1E1C; color: #F6F3EE; padding: 72px 6% 40px; display: flex; flex-direction: column; gap: 48px">
@@ -1521,61 +1541,198 @@ img{max-width:100%}
 <input type="hidden" name="form-name" value="enquiry">
 <input type="hidden" name="enquiry-type" id="enq-type" value="Wedding">
 <p hidden><label>Leave this empty <input name="bot-field"></label></p>
-<div style="background: #FFFFFF; padding: 44px 6%; display: flex; flex-direction: column; gap: 28px">
-<div style="display: flex; flex-direction: column; gap: 12px">
-<p style="margin: 0; font-size: 13px; letter-spacing: 0.15em; text-transform: uppercase; color: #5F5C56">I am enquiring about</p>
-<div style="display: flex; flex-wrap: wrap; gap: 10px">
-<button type="button" class="pill on" data-type="wedding">Wedding</button>
-<button type="button" class="pill" data-type="celebration">Private celebration</button>
-<button type="button" class="pill" data-type="gift">Gift order</button>
-<button type="button" class="pill" data-type="corporate">Corporate event</button>
-<button type="button" class="pill" data-type="event">Booking seats</button>
-<button type="button" class="pill" data-type="other">Something else</button>
+<div class="ef-box">
+<div class="ef-col">
+<p class="ef-l" id="enq-about">I am enquiring about</p>
+<div class="ef-pills" role="group" aria-labelledby="enq-about">
+<button type="button" class="pill on" data-type="wedding" aria-pressed="true">Wedding</button>
+<button type="button" class="pill" data-type="celebration" aria-pressed="false">Private celebration</button>
+<button type="button" class="pill" data-type="corporate" aria-pressed="false">Corporate event</button>
+<button type="button" class="pill" data-type="gift" aria-pressed="false">Gift order</button>
+<button type="button" class="pill" data-type="event" data-label="Event question" aria-pressed="false">An event</button>
+<button type="button" class="pill" data-type="other" aria-pressed="false">Something else</button>
+</div>
+<p class="ef-intro" id="enq-intro">Tell us a little about your wedding and we will be in touch within two working days.</p>
+</div>
+<div class="ef-grid">
+<div class="ef-f">
+<label for="enq-name" class="ef-l">Your name</label>
+<input id="enq-name" name="name" type="text" placeholder="First and last name" required autocomplete="name" class="ef-i">
+</div>
+<div class="ef-f">
+<label for="enq-email" class="ef-l">Email</label>
+<input id="enq-email" name="email" type="email" placeholder="you@example.com" required autocomplete="email" class="ef-i">
+</div>
+<div class="ef-f">
+<label for="enq-phone" class="ef-l">Phone</label>
+<input id="enq-phone" name="phone" type="tel" placeholder="Optional" autocomplete="tel" class="ef-i">
 </div>
 </div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 20px">
-<div style="display: flex; flex-direction: column; gap: 8px">
-<label for="enq-name" style="font-size: 13px; letter-spacing: 0.15em; text-transform: uppercase; color: #5F5C56">Your name</label>
-<input id="enq-name" name="name" required autocomplete="name" type="text" placeholder="First and last name" style="min-height: 50px; padding: 0 16px; border: 1px solid #CFC7B8; background: #FFFFFF; font-size: 16px; color: #1F1E1C">
+<div class="ef-group ef-grid" data-for="wedding">
+<div class="ef-f">
+<label for="enq-partner" class="ef-l">Your partner’s name</label>
+<input id="enq-partner" name="partner-name" type="text" placeholder="Optional" class="ef-i">
 </div>
-<div style="display: flex; flex-direction: column; gap: 8px">
-<label for="enq-partner" style="font-size: 13px; letter-spacing: 0.15em; text-transform: uppercase; color: #5F5C56">Partner or company</label>
-<input id="enq-partner" name="partner-or-company" type="text" placeholder="Optional" style="min-height: 50px; padding: 0 16px; border: 1px solid #CFC7B8; background: #FFFFFF; font-size: 16px; color: #1F1E1C">
-</div>
-<div style="display: flex; flex-direction: column; gap: 8px">
-<label for="enq-email" style="font-size: 13px; letter-spacing: 0.15em; text-transform: uppercase; color: #5F5C56">Email</label>
-<input id="enq-email" name="email" required autocomplete="email" type="email" placeholder="you@example.com" style="min-height: 50px; padding: 0 16px; border: 1px solid #CFC7B8; background: #FFFFFF; font-size: 16px; color: #1F1E1C">
-</div>
-<div style="display: flex; flex-direction: column; gap: 8px">
-<label for="enq-phone" style="font-size: 13px; letter-spacing: 0.15em; text-transform: uppercase; color: #5F5C56">Phone</label>
-<input id="enq-phone" name="phone" autocomplete="tel" type="tel" placeholder="Optional" style="min-height: 50px; padding: 0 16px; border: 1px solid #CFC7B8; background: #FFFFFF; font-size: 16px; color: #1F1E1C">
-</div>
-<div style="display: flex; flex-direction: column; gap: 8px">
-<label for="enq-date" style="font-size: 13px; letter-spacing: 0.15em; text-transform: uppercase; color: #5F5C56">Date (or rough month)</label>
-<input id="enq-date" name="date" type="text" placeholder="e.g. June 2027" style="min-height: 50px; padding: 0 16px; border: 1px solid #CFC7B8; background: #FFFFFF; font-size: 16px; color: #1F1E1C">
-</div>
-<div style="display: flex; flex-direction: column; gap: 8px">
-<label for="enq-guests" style="font-size: 13px; letter-spacing: 0.15em; text-transform: uppercase; color: #5F5C56">Number of guests</label>
-<input id="enq-guests" name="guests" type="text" placeholder="e.g. 80" style="min-height: 50px; padding: 0 16px; border: 1px solid #CFC7B8; background: #FFFFFF; font-size: 16px; color: #1F1E1C">
+<div class="ef-f">
+<label for="enq-service" class="ef-l">Planning you are interested in</label>
+<select id="enq-service" name="planning" class="ef-i ef-s">
+<option>Full planning</option>
+<option>Partial planning</option>
+<option>On the day direction</option>
+<option>An intimate wedding</option>
+<option>Not sure yet</option>
+</select>
 </div>
 </div>
-<div id="enq-venue-wrap">
-<div style="display: flex; flex-direction: column; gap: 8px">
-<label for="enq-venue" style="font-size: 13px; letter-spacing: 0.15em; text-transform: uppercase; color: #5F5C56">Venue</label>
-<select id="enq-venue" name="venue" style="min-height: 50px; padding: 0 12px; border: 1px solid #CFC7B8; background: #FFFFFF; font-size: 16px; color: #1F1E1C">
+<div class="ef-group ef-grid" data-for="corporate">
+<div class="ef-f">
+<label for="enq-company" class="ef-l">Company</label>
+<input id="enq-company" name="company" type="text" placeholder="Company name" autocomplete="organization" class="ef-i">
+</div>
+<div class="ef-f">
+<label for="enq-ctype" class="ef-l">Type of event</label>
+<select id="enq-ctype" name="corporate-event" class="ef-i ef-s">
+<option>Christmas party</option>
+<option>Summer party</option>
+<option>Client dinner</option>
+<option>Away day or retreat</option>
+<option>Team celebration</option>
+<option>Something else</option>
+</select>
+</div>
+</div>
+<div class="ef-group ef-grid" data-for="celebration">
+<div class="ef-f">
+<label for="enq-occasion" class="ef-l">The occasion</label>
+<select id="enq-occasion" name="occasion" class="ef-i ef-s">
+<option>Milestone birthday</option>
+<option>Anniversary</option>
+<option>Engagement</option>
+<option>Dinner party</option>
+<option>Murder mystery or themed evening</option>
+<option>Something else</option>
+</select>
+</div>
+</div>
+<div class="ef-group ef-grid" data-for="wedding celebration corporate">
+<div class="ef-f">
+<label for="enq-date" class="ef-l" id="enq-date-label">Date (or rough month)</label>
+<input id="enq-date" name="date" type="text" placeholder="e.g. June 2027" class="ef-i">
+</div>
+<div class="ef-f">
+<label for="enq-guests" class="ef-l">Number of guests</label>
+<input id="enq-guests" name="guests" type="text" placeholder="e.g. 80" inputmode="numeric" class="ef-i">
+</div>
+<div class="ef-f">
+<label for="enq-venue" class="ef-l">Venue</label>
+<select id="enq-venue" name="venue" class="ef-i ef-s">
 <option>We have a venue booked</option>
+<option>It will be at home or on our own premises</option>
 <option>We have some ideas</option>
 <option>We would love your help finding one</option>
 </select>
 </div>
+<div class="ef-f">
+<label for="enq-budget" class="ef-l" id="enq-budget-label">Budget</label>
+<input id="enq-budget" name="budget" type="text" placeholder="Optional, a rough figure helps" class="ef-i">
 </div>
-<div style="display: flex; flex-direction: column; gap: 8px">
-<label for="enq-msg" style="font-size: 13px; letter-spacing: 0.15em; text-transform: uppercase; color: #5F5C56">Tell us about it</label>
-<textarea id="enq-msg" name="message" rows="5" placeholder="The feeling you want, the people you are celebrating, anything you have already decided" style="padding: 14px 16px; border: 1px solid #CFC7B8; background: #FFFFFF; font-size: 16px; line-height: 1.6; color: #1F1E1C; resize: vertical"></textarea>
 </div>
-<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px">
-<button type="submit" id="enq-send" style="min-height: 52px; padding: 0 34px; border: 0; background: #1F3A30; color: #F6F3EE; font-family: 'Jost', sans-serif; font-size: 16px; letter-spacing: 0.04em; cursor: pointer">Send enquiry</button>
-<p style="margin: 0; font-size: 14px; color: #5F5C56">We never share your details. Read our <a href="/privacy">privacy policy</a>.</p>
+<div class="ef-group ef-grid" data-for="gift">
+<div class="ef-f ef-full">
+<label for="enq-hamper" class="ef-l">Which hamper</label>
+<select id="enq-hamper" name="hamper" required class="ef-i ef-s">
+<option value="">Choose a hamper</option>
+<option>Petite Celebration Hamper, £65</option>
+<option>Classic Celebration Hamper, £120</option>
+<option>Grand Celebration Hamper, £185</option>
+<option>Deluxe Grand Celebration, serves 6, £235</option>
+<option>Deluxe Grand Celebration, serves 8, £305</option>
+<option>Deluxe Grand Celebration, serves 10, £375</option>
+<option>Deluxe Grand Celebration, serves 12, £445</option>
+<option>Not sure yet, please advise</option>
+</select>
+</div>
+<div class="ef-f">
+<label for="enq-qty" class="ef-l">How many</label>
+<select id="enq-qty" name="quantity" class="ef-i ef-s">
+<option>1</option>
+<option>2</option>
+<option>3</option>
+<option>4</option>
+<option>5</option>
+<option>6 or more</option>
+</select>
+</div>
+<div class="ef-f">
+<label for="enq-needed" class="ef-l">Date needed</label>
+<input id="enq-needed" name="date-needed" type="date" class="ef-i">
+<p class="ef-note">Made to order and delivered within 3 working days. Deluxe Grand hampers need at least 5 days.</p>
+</div>
+<div class="ef-f">
+<label for="enq-recipient" class="ef-l">Who is it for?</label>
+<input id="enq-recipient" name="recipient-name" type="text" placeholder="Their name" class="ef-i">
+</div>
+<div class="ef-f ef-full">
+<label for="enq-address" class="ef-l">Delivery address</label>
+<textarea id="enq-address" name="delivery-address" rows="3" placeholder="House, street, town and postcode" class="ef-i ef-t"></textarea>
+<p class="ef-note">We deliver across Nottinghamshire, Lincolnshire and Leicestershire. Ask us about anywhere else.</p>
+</div>
+<div class="ef-f ef-full">
+<label for="enq-card" class="ef-l">Message for the card</label>
+<textarea id="enq-card" name="card-message" rows="3" placeholder="We will handwrite this and seal it with our monogram" maxlength="300" class="ef-i ef-t"></textarea>
+</div>
+<div class="ef-f ef-full">
+<span class="ef-l">Add a little extra</span>
+<label class="ef-chk"><input type="checkbox" name="extra-flutes" value="Glass flutes, £15 for two"> Glass flutes, £15 for two</label>
+<label class="ef-chk"><input type="checkbox" name="extra-flowers" value="Seasonal flowers, from £45"> Seasonal flowers, from £45</label>
+<label class="ef-chk"><input type="checkbox" name="extra-treats" value="Sweet treats box, £25"> Sweet treats box, £25</label>
+<input id="enq-extras" name="extras-notes" type="text" placeholder="How many pairs of flutes, flower colours, anything else to add" class="ef-i" style="margin-top:6px">
+</div>
+</div>
+<div class="ef-group ef-grid" data-for="event">
+<div class="ef-f ef-full">
+<label for="enq-event" class="ef-l">Which event</label>
+<select id="enq-event" name="event" class="ef-i ef-s">
+<option value="">Choose an event</option>
+<option>Galentine’s Prosecco Afternoon Tea, 13 February</option>
+<option>Mother’s Day Afternoon Tea</option>
+<option>Treachery at the Rectory</option>
+<option>Spring Tea Dance</option>
+<option>Restore at the Rectory</option>
+<option>Summer Soirée</option>
+<option>Requiem at the Rectory</option>
+<option>Christmas Market</option>
+<option>Another event</option>
+</select>
+<p class="ef-note"><span id="enq-gal-note" hidden>Galentine’s tickets are on sale now. <a href="https://buytickets.at/taylorwoodevents/2571260" target="_blank" rel="noopener">Book your seats online</a> and they are confirmed straight away.</span></p>
+</div>
+<div class="ef-f">
+<label for="enq-seats" class="ef-l">How many in your party</label>
+<select id="enq-seats" name="party-size" class="ef-i ef-s">
+<option>Not sure yet</option>
+<option>1</option>
+<option>2</option>
+<option>3</option>
+<option>4</option>
+<option>5</option>
+<option>6</option>
+<option>7</option>
+<option>8</option>
+<option>More than 8</option>
+</select>
+</div>
+<div class="ef-f">
+<label for="enq-diet" class="ef-l">Dietary or access needs</label>
+<input id="enq-diet" name="dietary-needs" type="text" placeholder="Optional" class="ef-i">
+</div>
+</div>
+<div class="ef-f">
+<label for="enq-msg" class="ef-l" id="enq-msg-label">Tell us about it</label>
+<textarea id="enq-msg" name="message" rows="5" placeholder="The feeling you want, the people you are celebrating, anything you have already decided" class="ef-i ef-t"></textarea>
+</div>
+<div class="ef-send">
+<button type="submit" id="enq-send">Send enquiry</button>
+<p>We never share your details. Read our <a href="/privacy">privacy policy</a>.</p>
 </div>
 </div>
 </form>
@@ -1583,7 +1740,7 @@ img{max-width:100%}
 <div style="background: #1F3A30; color: #F6F3EE; padding: 72px 8%; display: flex; flex-direction: column; align-items: center; gap: 20px; text-align: center">
 <img class="tw-brand" src="/images/logo.svg" width="120" height="120" alt="Taylor Wood Events">
 <h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 44px; line-height: 1.1">Thank you</h2>
-<p style="margin: 0; max-width: 460px; font-size: 17px; line-height: 1.7; color: #E4DED3">We have your <span id="enq-type-label">wedding</span> enquiry and will be in touch within two working days, and often sooner. We cannot wait to hear more.</p>
+<p style="margin: 0; max-width: 460px; font-size: 17px; line-height: 1.7; color: #E4DED3">We have your <span id="enq-type-label">wedding enquiry</span> and will be in touch within two working days, and often sooner. We cannot wait to hear more.</p>
 <p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 22px; color: #C9AE80">Stephanie &amp; Katie</p>
 <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 8px">
 <a href="/" style="font-size: 15px; text-decoration: none; color: #1F3A30; background: #F6F3EE; padding: 14px 26px">Back to home</a>
@@ -1769,6 +1926,7 @@ const show = () => {
   if (pages.length > 1) document.title = target.dataset.title === 'Home' ? 'Taylor Wood' : target.dataset.title + ' · Taylor Wood';
   if (canonical) canonical.href = 'https://taylorwoodevents.co.uk' + (id === 'home' ? '/' : '/' + id);
   window.scrollTo(0, 0);
+  window.dispatchEvent(new Event('tw:page'));
 };
 // Old links such as taylorwoodevents.co.uk/#weddings move to /weddings.
 const fromHash = () => {
@@ -1786,7 +1944,7 @@ document.addEventListener('click', ev => {
   const url = new URL(a.href);
   if (url.origin !== location.origin || !pageFor(url.pathname)) return;
   ev.preventDefault();
-  if (url.pathname !== location.pathname) history.pushState(null, '', url.pathname);
+  if (url.pathname + url.search !== location.pathname + location.search) history.pushState(null, '', url.pathname + url.search);
   show();
 });
 window.addEventListener('popstate', show);
@@ -1817,14 +1975,51 @@ if (su) su.addEventListener('click', async () => {
 });
 
 const tbtns = [...document.querySelectorAll('[data-type]')];
-const venue = document.getElementById('enq-venue-wrap');
-const label = document.getElementById('enq-type-label');
-tbtns.forEach(b => b.addEventListener('click', () => {
-  tbtns.forEach(x => x.classList.toggle('on', x === b));
-  venue.hidden = b.dataset.type !== 'wedding';
-  label.textContent = b.textContent.toLowerCase();
-  document.getElementById('enq-type').value = b.textContent;
-}));
+  const egroups = [...document.querySelectorAll('#enq-form .ef-group')];
+  const label = document.getElementById('enq-type-label');
+  const ecopy = {
+    wedding: {intro: 'Tell us a little about your wedding and we will be in touch within two working days.', date: 'Wedding date or season', budget: 'Overall wedding budget', msg: 'Tell us about your day', ph: 'The feeling you want, the people you are celebrating, anything you have already decided', send: 'Send enquiry', thanks: 'wedding enquiry'},
+    celebration: {intro: 'Tell us what you are celebrating and we will come back with ideas within two working days.', date: 'Date (or rough month)', budget: 'Budget', msg: 'Tell us about it', ph: 'Who you are celebrating, the mood you want, anything you have already planned', send: 'Send enquiry', thanks: 'celebration enquiry'},
+    corporate: {intro: 'Tell us your date, numbers and budget, and we will come back with a proposal within two working days.', date: 'Date (or rough month)', budget: 'Budget', msg: 'Tell us about the event', ph: 'Who it is for, what you would like it to achieve, any brand or timing requirements', send: 'Request a proposal', thanks: 'corporate event enquiry'},
+    gift: {intro: 'Tell us who the hamper is for and when it needs to arrive. We will confirm the details and send a payment link.', msg: 'Anything else we should know', ph: 'Dietary requirements or allergies, delivery instructions, a special occasion', send: 'Send gift order', thanks: 'gift order'},
+    event: {intro: 'Have a question about one of our events? Tell us which one and we will come back to you within two working days.', msg: 'Your question', ph: 'What would you like to know?', send: 'Send question', thanks: 'event question'},
+    other: {intro: 'Ask us anything and we will be in touch within two working days.', msg: 'How can we help?', ph: 'Tell us what you have in mind', send: 'Send enquiry', thanks: 'enquiry'}
+  };
+  let etype = 'wedding';
+  const setType = t => {
+    const b = tbtns.find(x => x.dataset.type === t) || tbtns[0];
+    etype = b.dataset.type;
+    tbtns.forEach(x => { x.classList.toggle('on', x === b); x.setAttribute('aria-pressed', String(x === b)); });
+    egroups.forEach(g => {
+      const on = g.dataset.for.split(' ').includes(etype);
+      g.hidden = !on;
+      g.querySelectorAll('input, select, textarea').forEach(el => { el.disabled = !on; });
+    });
+    const c = ecopy[etype];
+    document.getElementById('enq-intro').textContent = c.intro;
+    if (c.date) document.getElementById('enq-date-label').textContent = c.date;
+    if (c.budget) document.getElementById('enq-budget-label').textContent = c.budget;
+    document.getElementById('enq-msg-label').textContent = c.msg;
+    document.getElementById('enq-msg').placeholder = c.ph;
+    document.getElementById('enq-send').textContent = c.send;
+    if (label) label.textContent = c.thanks;
+    document.getElementById('enq-type').value = b.dataset.label || b.textContent;
+  };
+  tbtns.forEach(b => b.addEventListener('click', () => setType(b.dataset.type)));
+  const galNote = document.getElementById('enq-gal-note'), evSel = document.getElementById('enq-event');
+  const galCheck = () => { if (galNote && evSel) galNote.hidden = !evSel.value.startsWith('Galentine'); };
+  if (evSel) evSel.addEventListener('change', galCheck);
+  // Links such as /enquire?type=gift&hamper=Classic open the form with the right questions.
+  const epick = (id, v) => { const s = document.getElementById(id); if (!s || !v) return; const o = [...s.options].find(o => o.text.toLowerCase().startsWith(v.toLowerCase())); if (o) s.value = o.value || o.text; };
+  const eprefill = () => {
+    if (!document.getElementById('enq-form')) return;
+    const q = new URLSearchParams(location.search);
+    if (q.get('type')) setType(q.get('type'));
+    epick('enq-hamper', q.get('hamper')); epick('enq-service', q.get('planning')); epick('enq-event', q.get('event'));
+    galCheck();
+  };
+  if (document.getElementById('enq-form')) { setType('wedding'); eprefill(); }
+  window.addEventListener('tw:page', eprefill);
 const form = document.getElementById('enq-form'), thanks = document.getElementById('enq-thanks');
 const send = document.getElementById('enq-send');
 if (form) form.addEventListener('submit', async ev => {
@@ -1833,7 +2028,7 @@ if (form) form.addEventListener('submit', async ev => {
   try {
     const res = await post(new FormData(form));
     if (!res.ok || res.redirected) throw new Error(res.status);
-    form.hidden = true; thanks.hidden = false; form.reset();
+    form.hidden = true; thanks.hidden = false; form.reset(); setType(etype);
     thanks.scrollIntoView({behavior: 'smooth', block: 'center'});
   } catch (e) {
     alert('Sorry, your enquiry did not send. Please email hello@taylorwoodevents.co.uk and we will reply straight away.');
