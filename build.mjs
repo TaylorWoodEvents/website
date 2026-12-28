@@ -38,6 +38,7 @@ const business = {
   sameAs: ['https://www.instagram.com/taylorwoodevents/', 'https://www.facebook.com/profile.php?id=61597049198941', 'https://www.tiktok.com/@taylorwoodevents'],
 };
 // Only events with a confirmed venue belong here. Add the others as venues are confirmed.
+// When an event sells out, change InStock to SoldOut.
 const tickets = 'https://buytickets.at/taylorwoodevents/2571260';
 const events = [{
   '@type': 'Event', name: 'Galentine’s Prosecco Afternoon Tea',
@@ -46,7 +47,8 @@ const events = [{
   eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode', eventStatus: 'https://schema.org/EventScheduled',
   image: SITE + '/images/og-image.png', organizer: { '@id': SITE + '/#business' },
   location: { '@type': 'Place', name: 'Thurgarton Village Hall', address: { '@type': 'PostalAddress', addressLocality: 'Thurgarton', addressRegion: 'Nottinghamshire', addressCountry: 'GB' } },
-  offers: [['With prosecco', '42'], ['Alcohol free', '34']].map(([name, price]) => ({ '@type': 'Offer', name, price, priceCurrency: 'GBP', url: tickets })),
+  offers: [['With prosecco', '42'], ['Alcohol free', '34']].map(([name, price]) => ({ '@type': 'Offer', name, price, priceCurrency: 'GBP', url: tickets,
+    availability: 'https://schema.org/InStock', validFrom: '2026-12-21T18:00:00+00:00' })),
 }];
 
 const esc = s => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;');
