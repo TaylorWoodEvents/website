@@ -42,7 +42,7 @@ const business = {
 const tickets = 'https://buytickets.at/taylorwoodevents/2571260';
 const events = [{
   '@type': 'Event', name: 'Galentine’s Prosecco Afternoon Tea',
-  description: 'A single sitting of afternoon tea with half a bottle of prosecco each, or an alcohol free option. Just 60 seats.',
+  description: 'A single sitting of afternoon tea. The prosecco ticket includes half a bottle of prosecco each, or choose the alcohol free ticket. A drinks bar runs throughout the afternoon. Places are limited.',
   startDate: '2027-02-13T13:30:00+00:00', endDate: '2027-02-13T16:30:00+00:00',
   eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode', eventStatus: 'https://schema.org/EventScheduled',
   image: SITE + '/images/og-image.png', organizer: { '@id': SITE + '/#business' },
